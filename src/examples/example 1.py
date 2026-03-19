@@ -1,4 +1,4 @@
-import RobotsTxt_TheHunterDog.main
+import RobotsTxt_TheHunterDog
 USER_AGENT = "GOOGLEBOT"
-RobotsTxt_TheHunterDog.main.initRobotsTxt(USER_AGENT, robots_txt_url = "https://www.google.com/robots.txt")
-RobotsTxt_TheHunterDog.main.makeRequest("https://www.google.com", USER_AGENT)
+RobotsTxt_TheHunterDog.init_robots_txt(USER_AGENT, robots_txt_url = "https://www.google.com/robots.txt")
+RobotsTxt_TheHunterDog.make_get_request("https://www.google.com")

@@ -10,7 +10,7 @@ class BasicTest(unittest.TestCase):
         initRobotsTxt("Googlebot", robots_txt_url = "https://www.google.com/robots.txt")
 
     def test_request_disallowed(self):
-        self.assertRaises(Exception, make_get_request, "https://www.google.com/search?q=test", "Googlebot")
+        self.assertRaises(Exception, make_get_request, "https://www.google.com/search?q=test")
 
 
 if __name__ == '__main__':

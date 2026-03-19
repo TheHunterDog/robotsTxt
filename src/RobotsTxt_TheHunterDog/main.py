@@ -4,8 +4,11 @@ import requests
 allowed = []
 disallowed = []
 sitemap = []
+user_agent = None
 
 def init_robots_txt(request_user_agent, robots_txt_content = None, robots_txt_url = None):
+    global user_agent
+    user_agent = request_user_agent
     user_agent_found = False
     if robots_txt_content is None:
         if robots_txt_url is None:
@@ -33,9 +36,9 @@ def init_robots_txt(request_user_agent, robots_txt_content = None, robots_txt_ur
         else:
             continue
 
-def make_get_request(url, request_user_agent, headers = None):
+def make_get_request(url, headers = None):
     if headers is None:
-        headers = {"User-Agent": request_user_agent}
+        headers = {"User-Agent": user_agent}
     if re.compile("|".join(disallowed)).search(url):
         raise Exception(f"url {url} is disallowed")
     return requests.get(url, headers=headers)

@@ -1,3 +1,4 @@
+LICENSE.MD
 README.md
 pyproject.toml
 src/RobotsTxt_TheHunterDog/__init__.py

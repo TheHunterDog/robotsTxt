@@ -1,6 +1,8 @@
 [project]
 name="RobotsTxt_TheHunterDog"
-version="0.0.2"
+version="0.0.4"
 authors=[]
 description=""
 readme="README.md"
+license = "MIT"
+license-files = ["LICENSE*"]
