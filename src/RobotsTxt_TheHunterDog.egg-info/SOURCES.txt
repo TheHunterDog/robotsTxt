@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/RobotsTxt_TheHunterDog/__init__.py
+src/RobotsTxt_TheHunterDog/main.py
+src/RobotsTxt_TheHunterDog.egg-info/PKG-INFO
+src/RobotsTxt_TheHunterDog.egg-info/SOURCES.txt
+src/RobotsTxt_TheHunterDog.egg-info/dependency_links.txt
+src/RobotsTxt_TheHunterDog.egg-info/top_level.txt
+src/examples/example 1.py
