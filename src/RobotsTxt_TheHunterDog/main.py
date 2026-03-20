@@ -48,13 +48,13 @@ def __get_value_from_label(line) -> str:
 
 def __is_disallow_label(line) -> bool:
     acceptable_labels = ["disallow", "dissalow", "disalow", "diasllow", "disallaw"]
-    return line.lower().find(tuple(acceptable_labels)) != -1
+    return line.lower().find(",".join(acceptable_labels)) != -1
 def __is_allow_label(line) -> bool:
     acceptable_labels = ["allow", "alow", "allo"]
-    return line.lower().find(tuple(acceptable_labels)) != -1
+    return line.lower().find(",".join(acceptable_labels)) != -1
 def __is_sitemap_label(line) -> bool:
     acceptable_labels = ["sitemap", "sitmap", "sitemaps"]
-    return line.lower().find(tuple(acceptable_labels)) != -1
+    return line.lower().find(",".join(acceptable_labels)) != -1
 def __is_user_agent_label(line) -> bool:
     acceptable_labels = ["user-agent", "useragent", "user-agents", "useragents"]
-    return line.lower().find(tuple(acceptable_labels)) != -1
+    return line.lower().find(",".join(acceptable_labels)) != -1
